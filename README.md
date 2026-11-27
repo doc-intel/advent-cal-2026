@@ -1,25 +1,29 @@
 # Enterprise RAG Advent Calendar 2026: the code
 
-One folder per day, with a notebook you can run and the fictional documents it reads. The code is simple on purpose:
-open libraries (PyMuPDF, pandas, Tesseract...), a few lines per step, and the real output under each cell.
+An advent calendar of enterprise RAG: from 1 to 24 December, one article a day on building RAG on the documents a
+company really has, from scanned PDFs and spreadsheets to the process the business runs.
 
-| Day | Notebook | What it does |
-|---|---|---|
-| 1 | [J01_pdf_to_database](J01_pdf_to_database/J01_pdf_to_database.ipynb) | Turn a PDF into a small database: lines with their page and their box, pages, table of contents, images, and a summary of the file. The text layer for a native page, OCR for a scan. |
+The calendar, its doors and the article of each day: [doc-intel.github.io/advent](https://doc-intel.github.io/advent/)
 
-## Run it
+## What will be here
 
-```bash
-pip install -r requirements.txt
-```
+The code of each day is published here on the day its article comes out: one folder per day, with a notebook you can
+run and the fictional documents it reads. Nothing is here before its day, like the doors of the calendar.
 
-Day 1 also needs the [Tesseract](https://github.com/tesseract-ocr/tesseract) OCR engine installed on your machine.
-Then open a notebook and run it from its own folder.
+The month has four parts:
 
-## More advanced code
+1. Document processing and indexing
+2. Question parsing and retrieval
+3. Tools and controlled agents
+4. AI inside the process
 
-These notebooks are the simple version. The more advanced code (more readers, more tables, more checks, run on real
-long documents) is sold on Ko-fi: [https://ko-fi.com/s/8cb0ae941f](https://ko-fi.com/s/8cb0ae941f).
+## The code
+
+The notebooks are the simple version, on purpose: open libraries (PyMuPDF, pandas, Tesseract...), a few lines per
+step, and the real output under each cell, so you can reproduce every table of the article.
+
+The more advanced code (more readers, more tables, more checks, run on real long documents) is sold on Ko-fi:
+[https://ko-fi.com/s/8cb0ae941f](https://ko-fi.com/s/8cb0ae941f).
 
 ## The documents
 
