@@ -12,18 +12,18 @@ run and the fictional documents it reads. Nothing is here before its day, like t
 
 The month has four parts:
 
-1. Document processing and indexing
-2. Question parsing and retrieval
-3. Tools and controlled agents
-4. AI inside the process
+1. Document parsing and indexing
+2. Question parsing and document retrieval
+3. Generation with validation, and tools
+4. Agents in the whole business process
 
 ## The code
 
 The notebooks are the simple version, on purpose: open libraries (PyMuPDF, pandas, Tesseract...), a few lines per
 step, and the real output under each cell, so you can reproduce every table of the article.
 
-The more advanced code (more readers, more tables, more checks, run on real long documents) is sold on Ko-fi:
-[https://ko-fi.com/s/8cb0ae941f](https://ko-fi.com/s/8cb0ae941f).
+**For more, buy the whole package on Ko-fi:** [https://ko-fi.com/s/8cb0ae941f](https://ko-fi.com/s/8cb0ae941f). It has
+the advanced code of every day: more readers, more tables, more checks, run on real long documents.
 
 ## The documents
 
